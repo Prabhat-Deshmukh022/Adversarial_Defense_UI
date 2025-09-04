@@ -1,0 +1,36 @@
+# # PyTorch & Transformers
+# torch 
+# transformers
+# torchvision 
+# torchaudio
+
+# # COCO Tools (for annotation parsing)
+# pycocotools
+
+# # TQDM (for progress bars)
+# tqdm
+
+# # PIL is included with Python, but just in case
+# Pillow
+
+# faiss-cpu
+
+# # Object detection (YOLOv8 / YOLOv10 via Ultralytics)
+# ultralytics
+
+# # CLIP model and image embedding
+# transformers
+
+# # FAISS for similarity search
+# faiss-cpu  # or faiss-gpu if you're using a GPU runtime
+
+# # OpenCV for video processing
+# opencv-python
+
+# # PIL (comes with Python via Pillow, but ensure it's there)
+# Pillow
+
+flask
+scikit-learn==1.6.1
+websockets
+flask-cors
